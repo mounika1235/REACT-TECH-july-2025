@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>JS DOM</title>
+</head>
+<body>
+    <div id="app"></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const app = document.getElementById('app');           
+            const heading = document.createElement('h1');
+            heading.textContent = 'Hello World!';            
+            const paragraph = document.createElement('p');
+            paragraph.textContent = 'This is created using JavaScript DOM manipulation.';           
+            app.appendChild(heading);
+            app.appendChild(paragraph);
+        });
+    </script>
+</body>
+</html>
