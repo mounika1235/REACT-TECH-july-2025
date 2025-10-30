@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>React with Parcel</title>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="index.js"></script>
+    <script>
+      const heading = React.createElement('h1', null, 'Hello World!');
+        const paragraph = React.createElement('p', null, 'This is created using React.');
+        const container = React.createElement('div', null, [heading, paragraph]);
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(container);
+          </script>
+</body>
+</html>
