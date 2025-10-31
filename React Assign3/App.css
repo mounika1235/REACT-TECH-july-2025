@@ -1,0 +1,29 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+  background-color: #f1f3f4;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.title h1 {
+  margin: 10px 0;
+  font-size: 2.5rem;
+}
+
+.title h2 {
+  margin: 8px 0;
+  font-size: 2rem;
+}
+
+.title h3 {
+  margin: 6px 0;
+  font-size: 1.5rem;
+}
